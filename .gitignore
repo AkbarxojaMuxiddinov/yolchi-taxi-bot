@@ -1,0 +1,17 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+db.sqlite3
+db.sqlite3-*
+staticfiles/
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+deploy_upload.zip
+*.zip
