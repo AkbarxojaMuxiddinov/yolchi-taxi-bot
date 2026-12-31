@@ -126,6 +126,10 @@ python manage.py runserver      # admin panel, API va mini app
 python main.py                  # Telegram bot
 ```
 
+### Testlar
+
+`python manage.py test customers orders` buyrug'i narx hisoblash va Mini App Telegram imzosini tekshiradi. Testlar haqiqiy Telegram yoki OSRM xizmatiga ulanmaydi.
+
 ### Mini App'ni ulash
 
 Mini App faqat **HTTPS** manzildan ochiladi. Saytni joylagach, BotFather'da:
